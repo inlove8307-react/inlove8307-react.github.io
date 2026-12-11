@@ -4373,6 +4373,60 @@ const data = [
 		],
 		"id": "8997",
 		"movie": []
+	},
+	{
+		"image": "https://i1.avdbs.com/actor/a09/9692_n.jpg",
+		"name": {
+			"kr": "모치즈키 츠보미",
+			"en": "Tsubomi Mochizuki",
+			"cn": "望月つぼみ",
+			"other": []
+		},
+		"birth": "2003.11.16",
+		"height": "150",
+		"size": {
+			"bust": "B82",
+			"waist": "W54",
+			"hips": "H80"
+		},
+		"bra": "E",
+		"debut": "2023.05",
+		"title": "",
+		"desc": "",
+		"sns": [
+			{ "name": "x", "url": "https://x.com/Tsubomi_Mochi" },
+			{ "name": "instagram", "url": "https://www.instagram.com/tsubomi_mochi/" },
+			{ "name": "tiktok", "url": "" },
+			{ "name": "youtube", "url": "" }
+		],
+		"id": "9692"
+	},
+	{
+		"image": "https://i2.avdbs.com/actor/a11/11306_n.jpg",
+		"name": {
+			"kr": "마츠나가 아카리",
+			"en": "Akari Matsunaga",
+			"cn": "松永あかり",
+			"other": []
+		},
+		"birth": "2001.11.03",
+		"height": "",
+		"size": {
+			"bust": "B0",
+			"waist": "W0",
+			"hips": "H0"
+		},
+		"bra": "",
+		"debut": "2025.05",
+		"title": "SOD 홍보부 소속, 신입 SOD 여자사원",
+		"desc": "트위터@ferret_tanuki",
+		"sns": [
+			{ "name": "x", "url": "https://x.com/ferret_tanuki" },
+			{ "name": "instagram", "url": "" },
+			{ "name": "tiktok", "url": "" },
+			{ "name": "youtube", "url": "" }
+		],
+		"id": "11306"
 	}
 ];
 
